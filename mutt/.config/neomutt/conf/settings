@@ -1,6 +1,4 @@
-set alias_file  = ~/.mutt/alias
-#set tmpdir      = ~/.mutt/temp
-#set signatur    = ~/.mutt/signature
+set alias_file  = ~/.config/neomutt/aliases
 
 # Sidebar Patch --------------------------------------
 set sidebar_divider_char  = '  │'
@@ -26,7 +24,7 @@ set reply_regexp = "^(([Rr][Ee]?(\[[0-9]+\])?: *)?(\[[^]]+\] *)?)*"
 unset mark_old
 #set pager_index_lines=9
 #set pager_context=4
-set menu_scroll            # scroll in menus
-set tilde                  # show tildes like in vim
-set markers = no              # no ugly plus signs
+set menu_scroll                 # scroll in menus
+set tilde                       # show tildes like in vim
+set markers = no                # no ugly plus signs
 
